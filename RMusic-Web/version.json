@@ -1,12 +1,12 @@
 {
   "packageName": "com.rmusic.player",
-  "versionCode": 9,
-  "versionName": "1.6.2",
-  "notes": "• Aviso de actualización más claro: «Actualizar» y «Recordar más tarde» van uno debajo del otro, a todo lo ancho, y se leen completos con cualquier tamaño de letra.\n• Biblioteca: al abrir un álbum, artista o lista, «Reproducir» y «Aleatorio» ocupan la mitad del ancho cada uno y siempre caben en una sola línea.",
-  "sizeBytes": 43196634,
-  "sha256": "5c499e93c418018d1e7109b9fe83cc901e8cb0f6ea806a6e293c20f3fcde1a3d",
+  "versionCode": 10,
+  "versionName": "1.6.3",
+  "notes": "• Más canciones con audio: si una canción no aparece como tal en YouTube Music, RMusic la busca por título y artista principal y, si hace falta, entre los videos de YouTube (solo acepta uno del mismo artista y con casi la misma duración).\n• Sin esperas inútiles: si una canción de verdad no existe en YouTube, pasa de inmediato a la siguiente en lugar de reintentar.\n• Aviso correcto: en ese caso dice «Esta canción no está disponible en YouTube Music. Se pasó a la siguiente.», ya no pide revisar la conexión.",
+  "sizeBytes": 43197236,
+  "sha256": "c81b096f8c951c9d8c92ded8cbe16ddb4fdc7e030051fe8bc7fa698a2ac4c616",
   "signerSha256": "14b9bf97cefe75f91d13c9d6ce13ec4614ebd20007d1e0fd2e9b47f884bf2904",
   "minSdk": 26,
-  "publishedAt": "2026-12-03T23:58:28.901Z",
-  "apkUrl": "https://github.com/jemmdlher-boop/jemmdlher-boop.github.io/releases/download/v1.6.2/RMusic-1.6.2.apk"
+  "publishedAt": "2026-12-05T19:35:23.872Z",
+  "apkUrl": "https://github.com/jemmdlher-boop/jemmdlher-boop.github.io/releases/download/v1.6.3/RMusic-1.6.3.apk"
 }
